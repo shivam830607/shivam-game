@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flappy Bird</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Flappy Bird</h1>
+
+        <div class="score-container">
+            <div id="bestScore">Best: 0</div>
+            <div id="currentScore">Score: 0</div>
+        </div>
+    </header>
+
+    <main>
+        <canvas id="canvas" width="431" height="768"></canvas>
+    </main>
+
+    <div id="startScreen">
+        <h2>Tap to Start</h2>
+        <p>Touch the screen or press Space to fly.</p>
+    </div>
+
+    <div id="gameOverScreen" style="display:none;">
+        <h2>Game Over</h2>
+        <p id="finalScore">Score: 0</p>
+        <button id="restartBtn">Play Again</button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

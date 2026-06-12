@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#70c5ce;
+    font-family:'Press Start 2P', cursive;
+    text-align:center;
+    user-select:none;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    overflow:hidden;
+}
+
+/* Header */
+header{
+    width:100%;
+    max-width:431px;
+    margin:0 auto;
+}
+
+h1{
+    background:url("https://i.ibb.co/Q9yv5Jk/flappy-bird-set.png") 0% 340px;
+    padding:1.2rem 0;
+    margin:0;
+    color:#fff;
+    text-shadow:2px 2px 4px rgba(0,0,0,0.5);
+    font-size:18px;
+}
+
+/* Score Area */
+.score-container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px;
+    background:#5EE270;
+    color:#fff;
+    font-size:12px;
+    border-bottom:3px solid #3ea84f;
+}
+
+#bestScore,
+#currentScore{
+    padding:5px;
+}
+
+/* Game Canvas */
+canvas{
+    display:block;
+    width:100%;
+    max-width:431px;
+    height:auto;
+    background:url("https://i.ibb.co/r7Yf7dR/background.png")
+               center/cover no-repeat;
+    border-left:2px solid #000;
+    border-right:2px solid #000;
+    border-bottom:2px solid #000;
+    touch-action:none;
+}
+
+/* Start Screen */
+#startScreen{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    background:rgba(255,255,255,0.95);
+    padding:20px;
+    border-radius:12px;
+    width:90%;
+    max-width:320px;
+    z-index:10;
+}
+
+#startScreen h2{
+    font-size:18px;
+    margin-bottom:15px;
+}
+
+#startScreen p{
+    font-size:10px;
+    line-height:1.6;
+}
+
+/* Game Over Screen */
+#gameOverScreen{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    background:rgba(255,255,255,0.95);
+    padding:20px;
+    border-radius:12px;
+    width:90%;
+    max-width:320px;
+    z-index:20;
+}
+
+#gameOverScreen h2{
+    font-size:18px;
+    margin-bottom:15px;
+    color:#e53935;
+}
+
+#finalScore{
+    margin-bottom:15px;
+    font-size:12px;
+}
+
+#restartBtn{
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    background:#ffcc00;
+    cursor:pointer;
+    font-family:'Press Start 2P', cursive;
+    font-size:10px;
+    transition:0.3s;
+}
+
+#restartBtn:hover{
+    transform:scale(1.05);
+}
+
+/* Mobile Optimization */
+@media (max-width:480px){
+
+    h1{
+        font-size:14px;
+        padding:1rem 0;
+    }
+
+    .score-container{
+        font-size:10px;
+    }
+
+    #startScreen,
+    #gameOverScreen{
+        width:85%;
+    }
+}
+
+/* Tablet */
+@media (min-width:481px) and (max-width:768px){
+
+    header,
+    canvas{
+        max-width:431px;
+    }
+}
